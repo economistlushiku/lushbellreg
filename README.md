@@ -26,7 +26,7 @@ Written for `fweight`s, `pweight`s, `svy`, `bootstrap`, `margins`, robust and cl
 
 ## Tests
 
-`lushbellreg_test.do` checks the estimates against published output of the R package `bellreg` and an independent Python calculation. All 20 checks passed in Stata/BE 17.0 for Windows under the earlier working name of the command, `bellreg`; only the name has changed since.
+`lushbellreg_test.do` checks the estimates against published output of the R package `bellreg` and an independent Python calculation. All 20 checks passed in Stata/BE 17.0 for Windows.
 
 ## Cite
 
