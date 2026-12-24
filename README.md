@@ -1,0 +1,40 @@
+# lushbellreg
+
+Stata command for Bell, zero-inflated Bell, and hurdle Bell regression for overdispersed counts. Requires Stata 17 or later.
+
+**Author:** Eliya Lushiku, Department of Economics, Institute of Finance Management (IFM), Dar es Salaam, Tanzania. [ORCID 0009-0007-0660-5448](https://orcid.org/0009-0007-0660-5448)
+
+## Install
+
+```stata
+net install lushbellreg, from("https://raw.githubusercontent.com/economistlushiku/lushbellreg/main/") replace
+help lushbellreg
+```
+
+## Use
+
+```stata
+webuse fish, clear
+lushbellreg count persons i.livebait
+lushbellreg count persons i.livebait, inflate(child i.camper)
+lushbellreg count persons i.livebait, hurdle(child i.camper) vce(robust)
+margins, dydx(*)
+predict p0, pzero
+```
+
+Written for `fweight`s, `pweight`s, `svy`, `bootstrap`, `margins`, robust and clustered standard errors, and incidence-rate ratios (`irr`).
+
+## Tests
+
+`lushbellreg_test.do` checks the estimates against published output of the R package `bellreg` and an independent Python calculation. All 20 checks passed in Stata/BE 17.0 for Windows under the earlier working name of the command, `bellreg`; only the name has changed since.
+
+## Cite
+
+Lushiku, E. 2026. lushbellreg: Stata command for Bell, zero-inflated Bell, and hurdle Bell regression. Version 1.0.0. https://github.com/economistlushiku/lushbellreg
+
+Please also cite the authors of the models:
+
+- Castellares, F., S. L. P. Ferrari, and A. J. Lemonte. 2018. On the Bell distribution and its associated regression model for count data. *Applied Mathematical Modelling* 56: 172-185.
+- Lemonte, A. J., G. Moreno-Arenas, and F. Castellares. 2020. Zero-inflated Bell regression models for count data. *Journal of Applied Statistics* 47: 265-286.
+
+The test data come from the R package `bellreg` (MIT licence, see `LICENSE-testdata.md`).

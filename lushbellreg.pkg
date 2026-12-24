@@ -1,0 +1,18 @@
+v 3
+d lushbellreg. Bell, zero-inflated Bell, and hurdle Bell regression for counts
+d
+d Fits regression models for overdispersed counts by maximum likelihood.
+d Requires Stata 17 or later.
+d
+d Author: Eliya Lushiku, IFM, Dar es Salaam. eliya.lushiku@ifm.ac.tz
+d
+d Distribution-Date: 20261224
+f lushbellreg.ado
+f lushbellreg_p.ado
+f lushbellreg_w.ado
+f lushbellreg_lnb.ado
+f lushbellreg_lf.ado
+f lushbellreg_zi_lf.ado
+f lushbellreg_hu_lf.ado
+f lushbellreg.sthlp
+f lushbellreg_test.do
