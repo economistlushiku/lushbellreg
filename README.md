@@ -6,9 +6,17 @@ Stata command for Bell, zero-inflated Bell, and hurdle Bell regression for overd
 
 ## Install
 
+From the SSC Archive (recommended):
+
+```stata
+ssc install lushbellreg
+help lushbellreg
+```
+
+Or from GitHub:
+
 ```stata
 net install lushbellreg, from("https://raw.githubusercontent.com/economistlushiku/lushbellreg/main/") replace
-help lushbellreg
 ```
 
 ## Use
