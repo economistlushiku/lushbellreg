@@ -34,11 +34,11 @@ Written for `fweight`s, `pweight`s, `svy`, `bootstrap`, `margins`, robust and cl
 
 ## Tests
 
-`lushbellreg_test.do` checks the estimates against published output of the R package `bellreg` and an independent Python calculation. All 20 checks passed in Stata/BE 17.0 and StataNow/BE 19.5 for Windows.
+`lushbellreg_test.do` checks the estimates against published output of the R package `bellreg` and an independent Python calculation. All 21 checks in version 1.0.1 passed in StataNow/BE 19.5 for Windows.
 
 ## Cite
 
-Lushiku, E. 2026. lushbellreg: Stata command for Bell, zero-inflated Bell, and hurdle Bell regression. Version 1.0.0. https://github.com/economistlushiku/lushbellreg
+Lushiku, E. 2026. lushbellreg: Stata command for Bell, zero-inflated Bell, and hurdle Bell regression. Version 1.0.1. https://github.com/economistlushiku/lushbellreg
 
 Please also cite the authors of the models:
 
@@ -46,3 +46,9 @@ Please also cite the authors of the models:
 - Lemonte, A. J., G. Moreno-Arenas, and F. Castellares. 2020. Zero-inflated Bell regression models for count data. *Journal of Applied Statistics* 47: 265-286.
 
 The test data come from the R package `bellreg` (MIT licence, see `LICENSE-testdata.md`).
+
+## Changes
+
+**1.0.1 (28 December 2026).** With frequency weights, `e(N_zero)` now counts observations instead of rows. Estimates, standard errors, and log likelihoods are unchanged. Thanks to Choonjoo Lee for the report and the suggested correction.
+
+**1.0.0 (24 December 2026).** First release.

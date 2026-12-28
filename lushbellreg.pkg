@@ -6,7 +6,7 @@ d Requires Stata 17 or later.
 d
 d Author: Eliya Lushiku, IFM, Dar es Salaam. eliya.lushiku@ifm.ac.tz
 d
-d Distribution-Date: 20261224
+d Distribution-Date: 20261228
 f lushbellreg.ado
 f lushbellreg_p.ado
 f lushbellreg_w.ado
